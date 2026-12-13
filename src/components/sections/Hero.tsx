@@ -31,7 +31,7 @@ export const Hero = () => {
                     transition={{ duration: 0.5, delay: 0.2 }}
                     className="text-xl md:text-2xl text-white mb-8"
                     >
-                    I'm a dedicated <b>CS + Math student @ UIUC</b> passionate about building <b>innovative solutions</b> that have <b>meaningful impacts.</b>
+                    Incoming SWE Intern @ PayPal! <b>CS + Math student @ UIUC</b> heavily interested in <b>FinTech</b> and <b>backend systems.</b>.
                     </motion.p>
 
                     <motion.div

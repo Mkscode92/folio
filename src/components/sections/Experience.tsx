@@ -22,7 +22,7 @@ const experience: Experiences[] = [
   duration: "Summer 2027", 
   description: "",
   tags: ["Java", "TypeScript", "Spring Boot", "Node.js", "GraphQL"],
-  icon: "/images/uiuc.png",
+  icon: "/images/paypal.png",
   type: "work"},
   {id: "2",
   title: "Undergraduate Research Assistant",

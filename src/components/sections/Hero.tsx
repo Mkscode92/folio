@@ -79,7 +79,7 @@ export const Hero = () => {
                     <div className="relative w-64 h-64 md:w-80 md:h-80 lg:w-96 lg:h-96">
                         <div className="relative w-full h-full overflow-hidden border-4 border-blue-100 rounded-lg">
                             <Image
-                                src="/images/MohanV2.png"
+                                src="/images/profile_LD.png"
                                 alt="Mohan Srinivasula"
                                 fill
                                 className="object-cover"
